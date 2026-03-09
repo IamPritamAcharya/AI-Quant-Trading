@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Zip file
+ai quant.zip
+
+# Flutter build files
+mobile/ai_quant_trader/.dart_tool/
+mobile/ai_quant_trader/build/
+mobile/ai_quant_trader/.flutter-plugins
+mobile/ai_quant_trader/.flutter-plugins-dependencies
+mobile/ai_quant_trader/.packages
+mobile/ai_quant_trader/.metadata
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
